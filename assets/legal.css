@@ -1,0 +1,20 @@
+/* Calçadão style for the legal pages (privacidade, termos, segurança infantil, excluir conta). */
+:root{--bg:#F3EFE6;--surface:#FBF8F1;--border:#E2DACB;--text:#0F2135;--text2:#4A5562;--muted:#6F747A;--coral:#DD5631;--sun:#FF7A59;
+--wave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 24'%3E%3Cpath fill='%230F2135' d='M0 6 C8 -1.5 16 -1.5 24 6 S40 13.5 48 6 V18 C40 25.5 32 25.5 24 18 S8 10.5 0 18Z'/%3E%3C/svg%3E")}
+@media (prefers-color-scheme:dark){:root{--bg:#0B151F;--surface:#12202D;--border:#24374A;--text:#F3EFE6;--text2:#B7BEC6;--muted:#8692A0;--coral:#FF7A59;
+--wave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 24'%3E%3Cpath fill='%23F3EFE6' d='M0 6 C8 -1.5 16 -1.5 24 6 S40 13.5 48 6 V18 C40 25.5 32 25.5 24 18 S8 10.5 0 18Z'/%3E%3C/svg%3E")}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6}
+.site-header{max-width:760px;margin:0 auto;padding:22px 24px 18px}
+.wordmark{display:inline-flex;align-items:flex-start;font-weight:800;letter-spacing:-.04em;text-decoration:none;font-size:30px;line-height:1;color:var(--text)}
+.wordmark::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--sun);margin:3px 0 0 3px}
+.waves{height:24px;background-image:var(--wave);background-size:48px 24px}
+main{max-width:760px;margin:0 auto;padding:40px 24px 64px}
+h1{font-size:clamp(32px,5vw,44px);letter-spacing:-.035em;line-height:1.05;margin:0 0 16px}
+h2{font-size:22px;letter-spacing:-.02em;margin:36px 0 8px}
+h3{font-size:18px;margin:24px 0 6px}
+p,li{color:var(--text2)}
+a{color:var(--text)}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--border);padding:8px;text-align:left}
+.site-footer{max-width:760px;margin:0 auto;padding:28px 24px 48px;font-size:14px;color:var(--muted)}
+.site-footer a{color:var(--text2);text-decoration:none;margin-right:16px}
