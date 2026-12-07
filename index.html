@@ -63,7 +63,11 @@
   .btn.primary { background: var(--primary); color: var(--on-primary); }
   .btn.quiet { background: var(--muted-surface); color: var(--text); }
   .btn svg { width: 18px; height: 18px; }
-  .note { font-size: 14px; color: var(--muted); margin-top: 14px; }
+  .note { font-size: 15px; color: var(--muted); margin-top: 16px; }
+  .note a { color: var(--text); font-weight: 700; }
+  .soon { color: var(--coral); font-weight: 700; }
+  .badge { display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 999px; font-weight: 700; font-size: 15px; color: var(--muted); box-shadow: inset 0 0 0 1.5px var(--border); }
+  .badge svg { width: 18px; height: 18px; }
 
   .phone { justify-self: center; width: min(320px, 100%); aspect-ratio: 9 / 18.5; border-radius: 44px; background: var(--surface); border: 1px solid var(--border); box-shadow: 0 30px 60px -30px rgba(15,33,53,.35); padding: 22px 18px; display: flex; flex-direction: column; gap: 14px; overflow: hidden; }
   .phone .wordmark { font-size: 26px; }
@@ -122,7 +126,7 @@
     <a class="wordmark" href="./" aria-label="ONDA, início">onda</a>
     <nav aria-label="Principal">
       <a href="#o-que-e">O que é</a>
-      <a href="#entrar">Entrar na ONDA</a>
+      <a href="#entrar">Em breve</a>
       <a href="mailto:contato@onda.app.br">Contato</a>
     </nav>
   </div>
@@ -137,16 +141,16 @@
         <h1>Menos audiência. Mais amigos.</h1>
         <p class="lead">Fotos de hoje e de antigamente, com as pessoas que importam. Sem seguidor desconhecido, sem dancinha de algoritmo.</p>
         <div class="ctas">
-          <a class="btn primary" href="https://testflight.apple.com/join/XEM7HY54">
+          <span class="badge">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.7c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1ZM13.9 5c.7-.9 1.2-2 1-3.2-1 .1-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5Z"/></svg>
-            Testar no iPhone
-          </a>
-          <a class="btn quiet" href="mailto:contato@onda.app.br?subject=Quero%20testar%20a%20ONDA%20no%20Android">
+            App Store
+          </span>
+          <span class="badge">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.5 19.4 6.4a.4.4 0 0 0-.7-.4l-1.8 3.2A11 11 0 0 0 12 8.2c-1.8 0-3.4.4-4.9 1L5.3 6a.4.4 0 1 0-.7.4l1.8 3.1A9.5 9.5 0 0 0 1.5 17h21a9.5 9.5 0 0 0-4.9-7.5ZM7 14.4a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm10 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg>
-            Pedir convite Android
-          </a>
+            Google Play
+          </span>
         </div>
-        <p class="note">Estamos em versão de testes, entrando turma por turma.</p>
+        <p class="note"><span class="soon">Em breve</span> nas lojas. Quer saber primeiro? <a href="mailto:contato@onda.app.br?subject=Quero%20ser%20avisado%20quando%20a%20ONDA%20chegar">Avise-me</a>.</p>
       </div>
       <div class="phone" aria-hidden="true">
         <span class="wordmark">onda</span>
@@ -196,12 +200,11 @@
 
     <section class="join" id="entrar">
       <div>
-        <h2>Bora entrar na ONDA?</h2>
-        <p>No iPhone, instale pelo TestFlight. No Android, mande um e-mail e a gente libera o seu acesso.</p>
+        <h2>A ONDA chega em breve.</h2>
+        <p>Estamos terminando os últimos detalhes com a primeira turma. Mande um e-mail e a gente avisa quando estiver nas lojas.</p>
       </div>
       <div class="ctas">
-        <a class="btn primary" href="https://testflight.apple.com/join/XEM7HY54">Testar no iPhone</a>
-        <a class="btn quiet" href="mailto:contato@onda.app.br?subject=Quero%20testar%20a%20ONDA%20no%20Android">Pedir convite Android</a>
+        <a class="btn primary" href="mailto:contato@onda.app.br?subject=Quero%20ser%20avisado%20quando%20a%20ONDA%20chegar">Quero ser avisado</a>
       </div>
     </section>
   </div>
